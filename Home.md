@@ -14,6 +14,3 @@ Be sure you fully calibrate your PS Move controller before using it in VR!
 5. run ALVR, start server
 6. start ALVR in your Oculus Go and connect with your server
 7. enjoy a low cost VR solution!  :smile:  :smile:
-
-## Oculus Go with three PS Move Controllers hands/head, 6DOF with PS Eye
-tbd
