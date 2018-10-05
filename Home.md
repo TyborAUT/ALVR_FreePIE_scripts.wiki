@@ -6,6 +6,9 @@
 # Required tools
 
 ALVR - [Link](https://github.com/polygraphene/ALVR/releases) - Handles the SteamVR interface streams audio and video to your headset
+
 Freepie - [Link](http://andersmalmgren.github.io/FreePIE/) - Allows you to send orientation and positional information to ALVR
+
 PSMoveService - [Link](https://github.com/cboulay/PSMoveService/releases)- Handles PSmove controllers and cameras
+
 PSMoveFreePieBridge - [Link](https://bitbucket.org/hawkinse/psmovefreepiebridge/downloads/) - Allows you to interface with PSMove controllers in FreePie
