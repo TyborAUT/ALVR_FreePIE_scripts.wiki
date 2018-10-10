@@ -5,6 +5,8 @@
 
 # Required tools
 
+5GHz WiFi router (802.11ac)
+
 ALVR - [Link](https://github.com/polygraphene/ALVR/releases) - Handles the SteamVR interface streams audio and video to your headset
 
 Freepie - [Link](http://andersmalmgren.github.io/FreePIE/) - Allows you to send orientation and positional information to ALVR
