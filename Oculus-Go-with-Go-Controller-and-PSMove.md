@@ -10,6 +10,9 @@ Be sure you fully calibrate your PS Move controller before using it in VR!
 6. start ALVR in your Oculus Go and connect with your server
 7. enjoy a low cost VR solution!  :smile:  :smile:
 
+## Default Mode
+Maps move btn to trackpad click.
+
 ## Fly Mode
 With this mode you can move around in virtual space just as if you have head/body tracking.
 Use trackpad of Go Controller, touch up/down to fly forward/backward in controller direction, click center to reset movement.
@@ -33,6 +36,7 @@ When this mode is selected, you can rotate your upper arm from 0Â° (down) to 90Â
   1. cross    -> "**grip**"
   1. circle   -> "**start**"
   1. move btn -> selected mode dependent:
+     1. **default mode** -> "trackpad click"
      1. **fly mode** with Go Controller trackpad & direction
      1. **arm rotation** with PS Move Controller up/down rotation
   1. PS btn   -> "**system**"
